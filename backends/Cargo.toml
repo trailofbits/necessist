@@ -57,7 +57,7 @@ ruff_source_file = "0.0.23"
 ruff_text_size = "0.0.23"
 
 # Hardhat
-swc_core = { version = "84.0", features = [
+swc_core = { version = "85.1", features = [
     "common",
     "ecma_ast",
     "ecma_parser",
