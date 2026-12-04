@@ -1,7 +1,7 @@
 {
   description = "Necessist — find unnecessary code in tests";
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
   inputs.rust-overlay = {
     url = "github:oxalica/rust-overlay";
     inputs.nixpkgs.follows = "nixpkgs";
@@ -29,23 +29,23 @@
             inherit system;
             overlays = [ rust-overlay.overlays.default ];
           };
-          # Locked dependencies require a newer Rust than nixpkgs 26.05 provides.
           toolchain = pkgs.rust-bin.stable.latest.minimal;
           rustPlatform = pkgs.makeRustPlatform {
             cargo = toolchain;
             rustc = toolchain;
           };
           manifest = builtins.fromTOML (builtins.readFile ./necessist/Cargo.toml);
+          workspace = builtins.fromTOML (builtins.readFile ./Cargo.toml);
+          workspacePackage = workspace.workspace.package;
           name = manifest.package.name;
         in
         {
           necessist = rustPlatform.buildRustPackage {
             pname = name;
-            version = manifest.package.version;
-            src = pkgs.lib.cleanSourceWith {
-              src = ./.;
-              filter = path: type: builtins.baseNameOf path != "target" && pkgs.lib.cleanSourceFilter path type;
-            };
+            version = workspacePackage.version;
+            src = pkgs.nix-gitignore.gitignoreFilterSourcePure pkgs.lib.cleanSourceFilter [
+              ./.gitignore
+            ] ./.;
 
             cargoLock.lockFile = ./Cargo.lock;
             cargoBuildFlags = [
@@ -71,8 +71,12 @@
 
             meta = {
               description = manifest.package.description;
-              homepage = manifest.package.repository;
-              license = pkgs.lib.meta.getLicenseFromSpdxId manifest.package.license;
+              homepage = workspacePackage.repository;
+              license =
+                if workspacePackage.license == "AGPL-3.0" then
+                  pkgs.lib.licenses.agpl3Only
+                else
+                  pkgs.lib.meta.getLicenseFromSpdxId workspacePackage.license;
               mainProgram = name;
               platforms = systems;
             };
@@ -80,5 +84,8 @@
           default = self.packages.${system}.necessist;
         }
       );
+      checks = forAllSystems (system: {
+        inherit (self.packages.${system}) necessist;
+      });
     };
 }
