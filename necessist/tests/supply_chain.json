@@ -164,22 +164,6 @@
         "name": "SWC Bot"
       }
     ],
-    "attribute-derive": [
-      {
-        "id": 118394,
-        "kind": "user",
-        "login": "ModProg",
-        "name": "Roland Fredenhagen"
-      }
-    ],
-    "attribute-derive-macro": [
-      {
-        "id": 118394,
-        "kind": "user",
-        "login": "ModProg",
-        "name": "Roland Fredenhagen"
-      }
-    ],
     "autocfg": [
       {
         "id": 539,
@@ -518,14 +502,6 @@
         "name": "Ed Page"
       }
     ],
-    "collection_literals": [
-      {
-        "id": 153279,
-        "kind": "user",
-        "login": "staedoix",
-        "name": "Edward"
-      }
-    ],
     "colorchoice": [
       {
         "id": 460,
@@ -774,20 +750,6 @@
         "kind": "user",
         "login": "jhpratt",
         "name": "Jacob Pratt"
-      }
-    ],
-    "derive-where": [
-      {
-        "id": 34642,
-        "kind": "user",
-        "login": "daxpedda",
-        "name": null
-      },
-      {
-        "id": 118394,
-        "kind": "user",
-        "login": "ModProg",
-        "name": "Roland Fredenhagen"
       }
     ],
     "diesel": [
@@ -1530,14 +1492,6 @@
         "name": "Dirkjan Ochtman"
       }
     ],
-    "interpolator": [
-      {
-        "id": 118394,
-        "kind": "user",
-        "login": "ModProg",
-        "name": "Roland Fredenhagen"
-      }
-    ],
     "is-macro": [
       {
         "id": 7286,
@@ -1770,22 +1724,6 @@
         "kind": "user",
         "login": "rust-lang-owner",
         "name": null
-      }
-    ],
-    "manyhow": [
-      {
-        "id": 118394,
-        "kind": "user",
-        "login": "ModProg",
-        "name": "Roland Fredenhagen"
-      }
-    ],
-    "manyhow-macros": [
-      {
-        "id": 118394,
-        "kind": "user",
-        "login": "ModProg",
-        "name": "Roland Fredenhagen"
       }
     ],
     "memchr": [
@@ -2244,14 +2182,6 @@
         "name": "Ed Page"
       }
     ],
-    "proc-macro-utils": [
-      {
-        "id": 118394,
-        "kind": "user",
-        "login": "ModProg",
-        "name": "Roland Fredenhagen"
-      }
-    ],
     "proc-macro2": [
       {
         "id": 3618,
@@ -2266,22 +2196,6 @@
         "kind": "user",
         "login": "dtolnay",
         "name": "David Tolnay"
-      }
-    ],
-    "quote-use": [
-      {
-        "id": 118394,
-        "kind": "user",
-        "login": "ModProg",
-        "name": "Roland Fredenhagen"
-      }
-    ],
-    "quote-use-macros": [
-      {
-        "id": 118394,
-        "kind": "user",
-        "login": "ModProg",
-        "name": "Roland Fredenhagen"
       }
     ],
     "r-efi": [
