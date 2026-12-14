@@ -33,7 +33,7 @@ similar-asserts = "2.0"
 supply_chain = "0.2"
 toml = "1.1"
 trycmd = "1.2"
-walkdir = "2.5"
+walkdir = "3.1"
 yaml_serde = "0.10"
 
 testing = { path = "../testing" }
