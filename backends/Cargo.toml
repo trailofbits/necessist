@@ -51,13 +51,13 @@ tree-sitter-go = "0.25"
 tree-sitter-php = "0.25"
 
 # Python
-ruff_python_ast = "0.0.24"
-ruff_python_parser = "0.0.24"
-ruff_source_file = "0.0.24"
-ruff_text_size = "0.0.24"
+ruff_python_ast = "0.0.25"
+ruff_python_parser = "0.0.25"
+ruff_source_file = "0.0.25"
+ruff_text_size = "0.0.25"
 
 # Hardhat
-swc_core = { version = "86.0", features = [
+swc_core = { version = "87.0", features = [
     "common",
     "ecma_ast",
     "ecma_parser",
