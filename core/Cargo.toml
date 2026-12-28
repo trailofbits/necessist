@@ -11,13 +11,13 @@ version = { workspace = true }
 ansi_term = "0.12"
 anyhow = "1.0"
 bitflags = "2.13"
-cargo-util = "0.2"
+cargo-util = "0.3"
 clap = { version = "4.6", features = ["cargo", "derive"], optional = true }
 ctrlc = "3.5"
 diesel = { version = "2.3", features = ["sqlite"] }
 dunce = "1.0"
 elaborate = "2.2"
-git2 = "0.21"
+git2 = "0.22"
 heck = "0.5"
 hex = "0.4"
 indexmap = "2.14"
