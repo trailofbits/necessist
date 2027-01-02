@@ -1,6 +1,6 @@
 url = "https://github.com/pyth-network/pyth-crosschain"
 rev = "pyth-evm-contract-v1.4.6"
-target_os = ["linux", "macos"]
+target_os = "linux"
 subdir = "pythnet/message_buffer"
 framework = "anchor"
 parsing_only = true

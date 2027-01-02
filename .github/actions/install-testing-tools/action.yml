@@ -17,7 +17,7 @@ runs:
 
     # smoelius: https://docs.solana.com/cli/install-solana-cli-tools
     - name: Install Agave
-      if: ${{ runner.os != 'Windows' }}
+      if: ${{ runner.os == 'Linux' }}
       run: |
         sh -c "$(curl -sSfL https://release.anza.xyz/v$AGAVE_VERSION/install)"
         echo "$HOME/.local/share/solana/install/active_release/bin" >> "$GITHUB_PATH"
@@ -32,7 +32,7 @@ runs:
 
     # smoelius: https://www.anchor-lang.com/docs/installation
     - name: Install Anchor
-      if: ${{ runner.os != 'Windows' }}
+      if: ${{ runner.os == 'Linux' }}
       run: |
         mkdir -p ~/.config/solana
         cp backends/src/anchor/rfc8032_test_vector.json ~/.config/solana/id.json
