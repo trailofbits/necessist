@@ -19,7 +19,7 @@
 | necessist                  |                                          |           | X    | X     | X     | X       | 1         |
 | operator-filter-registry   | v1.4.2                                   |           |      | X     | X     | X       | 0         |
 | proptest_https             | c620fd254cefc81113aac69dd3336b13067d97e1 |           | X    | X     | X     | X       | 0         |
-| pyth                       | pyth-evm-contract-v1.4.6                 | anchor    |      | X     | X     |         | 0         |
+| pyth                       | pyth-evm-contract-v1.4.6                 | anchor    |      | X     |       |         | 0         |
 | seaport_foundry            | 1.6                                      | foundry   | X    | X     | X     | X       | 1         |
 | seaport_hardhat            | 1.6                                      | hardhat   |      | X     | X     | X       | 1         |
 | storybook                  | v10.6.3                                  |           | X    | X     | X     |         | 0         |
